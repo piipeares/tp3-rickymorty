@@ -174,4 +174,5 @@ const CharacterCardSingle = ({ character }) => {
   );
 };
 
+
 export default CharacterCardSingle;
